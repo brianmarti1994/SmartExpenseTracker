@@ -1,0 +1,35 @@
+﻿@if (IsOpen)
+{
+    <div class="modal-backdrop-soft" @onclick="Close"></div>
+    <div class="modal-soft">
+        <div class="panel" @onclick:stopPropagation="true">
+            <div class="head">
+                <div class="fw-bold">@Title</div>
+                <button class="btn btn-sm btn-outline-secondary btn-pill" @onclick="Close">✕</button>
+            </div>
+            <div class="body">
+                @ChildContent
+            </div>
+            @if (FooterContent is not null)
+            {
+                <div class="foot">
+                    @FooterContent
+                </div>
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public bool IsOpen { get; set; }
+    [Parameter] public EventCallback<bool> IsOpenChanged { get; set; }
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+    [Parameter] public RenderFragment? FooterContent { get; set; }
+
+    private async Task Close()
+    {
+        IsOpen = false;
+        await IsOpenChanged.InvokeAsync(false);
+    }
+}
