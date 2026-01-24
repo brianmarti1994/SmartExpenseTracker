@@ -1,5 +1,15 @@
 # 💸 Smart Expense Tracker
 
+<p align="center">
+<a href="https://youtu.be/H6k2dRCkpKc" target="_blank">
+  <img
+    width="400"
+    height="280"
+    alt="Watch demo video"
+    src="https://github.com/user-attachments/assets/06cea9e1-2fb3-4523-81ac-5de9d8cfe55f"
+  />
+</a>
+</p>
 A **modern, AI-powered expense tracking system** built with **.NET Core**, **Blazor**, **Entity Framework Core**, and **ML.NET**.  
 Track expenses, scan receipts, auto-categorize spending, visualize insights, and stay within budget.
 
@@ -13,11 +23,6 @@ Track expenses, scan receipts, auto-categorize spending, visualize insights, and
 
 ### 🔄 Application Flow
 <img width="250" height="400" alt="image" src="https://github.com/user-attachments/assets/41f32c17-7b54-4956-98a1-e30cf7687aff" />
-
-
-### 🖥 Dashboard UI
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/f028a765-5b47-4452-8bc1-c0391d106467" />
-
 
 ---
 
